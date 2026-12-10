@@ -4,7 +4,7 @@
   <img src="./portrait.svg" alt="Animated terminal dot portrait" width="620" />
 </p>
 
-Animated terminal-style portrait of Divytosh Upadhyay ([GitHub](https://github.com/Divya-techie-cmd)). Generate one from a portrait on a plain background and drop it into your GitHub README.
+Animated terminal-style portrait of Divytosh Upadhyay ([GitHub](https://github.com/Divy-techie-cmd)). Generate one from a portrait on a plain background and drop it into your GitHub README.
 
 ## What it does
 

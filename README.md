@@ -1,8 +1,12 @@
 # Terminal Profile Generator
 
 <p align="center">
-  <img src="./portrait.svg" alt="Animated terminal dot portrait" width="620" />
+  <img src="./portrait.svg" alt="Divytosh Upadhyay terminal portrait" width="420" />
 </p>
+
+<h1 align="center">Hi, I'm Divytosh Upadhyay</h1>
+
+<p align="center"><sub>Portrait made with a modified version of Terminal Profile Generator by Aj Kolaganti (MIT License).</sub></p>
 
 Animated terminal-style portrait of Divytosh Upadhyay ([GitHub](https://github.com/Divy-techie-cmd)). Generate one from a portrait on a plain background and drop it into your GitHub README.
 
